@@ -39,10 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## String
 |  |
 | ------- |
