@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0540-single-element-in-a-sorted-array](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
 | [1922-count-good-numbers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
@@ -101,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0148-sort-list) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
