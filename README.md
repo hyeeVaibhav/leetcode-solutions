@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0061-rotate-list) |
 | [0328-odd-even-linked-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Array
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0061-rotate-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0061-rotate-list) |
 | [0876-middle-of-the-linked-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
 |  |
