@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+| [0371-sum-of-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [1922-count-good-numbers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0078-subsets) |
+| [0371-sum-of-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 ## Dynamic Programming
 |  |
 | ------- |
