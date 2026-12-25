@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0078-subsets) |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 ## Binary Search
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
 | [1922-count-good-numbers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
@@ -109,4 +111,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
