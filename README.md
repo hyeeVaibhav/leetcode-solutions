@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+| [0279-perfect-squares](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0371-sum-of-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [1922-count-good-numbers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0279-perfect-squares](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0279-perfect-squares) |
 ## Manacher
 |  |
 | ------- |
@@ -138,4 +140,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0279-perfect-squares) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
