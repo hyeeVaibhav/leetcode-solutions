@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0078-subsets) |
 | [0371-sum-of-two-integers](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0389-find-the-difference](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0389-find-the-difference](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -112,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0147-insertion-sort-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0148-sort-list) |
+| [0389-find-the-difference](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0389-find-the-difference) |
 ## Merge Sort
 |  |
 | ------- |
