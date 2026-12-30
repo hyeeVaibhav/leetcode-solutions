@@ -17,11 +17,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0204-count-primes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0540-single-element-in-a-sorted-array](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0148-sort-list) |
 | [0389-find-the-difference](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Merge Sort
 |  |
 | ------- |
@@ -169,4 +172,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/0223-rectangle-area) |
+## Greedy
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Sliding Window
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/hyeeVaibhav/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 <!---LeetCode Topics End-->
